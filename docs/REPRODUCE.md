@@ -139,7 +139,10 @@ python predict.py --image /path/to/image.png --words 跳,屋,经
 ## 6. FeishuAgent 本地模型集成
 
 - 核心模块：`feishuagent/rag/cnki_captcha.py`、`feishuagent/rag/cnki_local_models.py`、`feishuagent/scripts/codex_batch.py`。
-- 将 `finetune/` 下导出的模型放到默认目录（或设置环境变量）：
+- 模型已发布到 Hugging Face / ModelScope（链接见 `docs/MODELS.md`），可直接下载：
+  - `hf download gong0907/cnki-charword-captcha-ocr --local-dir /path/to/cnki-charword-captcha-ocr`，`CNKI_CHARWORD_MODEL_DIR` 指向其 `onnx/` 目录；
+  - `hf download gong0907/cnki-clickword-captcha-ocr --local-dir /path/to/cnki-clickword-captcha-ocr`，`CNKI_CLICKWORD_MODEL_DIR` 指向该仓库根目录（保留 `onnx/` 与 `assets/`）。
+- 也可以使用本地 `finetune/` 下导出的模型（或设置环境变量）：
   - `CNKI_CLICKWORD_MODEL_DIR=.../finetune/clickword-dataset/finetune/models`
   - `CNKI_CHARWORD_MODEL_DIR=.../finetune/charword-dataset/ocr-finetune/models/onnx`
 - 配置：`feishuagent/config/runtime.env.example` → `feishuagent/config/runtime.env`。

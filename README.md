@@ -17,6 +17,17 @@
 
 两个数据集均包含：原始图片、原始审核标注、修正后标注、**GPT 视觉预标注原始记录**（charWord 5,071 条 / clickWord 7,980 条）、固定划分、图像字节嵌入的 Parquet 分片、分布图与中英文详细说明。详细统计与字段见 [docs/DATASETS.md](docs/DATASETS.md)。
 
+## 模型已发布（Hugging Face & ModelScope）
+
+| 模型 | 用途 | Hugging Face | ModelScope | 关键结果 |
+|---|---|---|---|---|
+| **charWord 四位数字验证码 OCR 模型** | 120×40 四位数字验证码整串识别 | [gong0907/cnki-charword-captcha-ocr](https://huggingface.co/gong0907/cnki-charword-captcha-ocr) | [gongfan990/cnki-charword-captcha-ocr](https://www.modelscope.cn/models/gongfan990/cnki-charword-captcha-ocr) | 测试 761 张 **100%**；5 折 OOF 4,310 张 **100%** |
+| **clickWord 点选汉字验证码求解模型** | 310×155 点选汉字：检测 + 487 类分类 + 模板 + wordList 约束匹配 | [gong0907/cnki-clickword-captcha-ocr](https://huggingface.co/gong0907/cnki-clickword-captcha-ocr) | [gongfan990/cnki-clickword-captcha-ocr](https://www.modelscope.cn/models/gongfan990/cnki-clickword-captcha-ocr) | 测试 588 张 **100%（588/588）**；单字分类 98.30%（test） |
+
+- **charWord 模型**：12 个 ResNet18/34 模型（5 个 `cv_clean` 80×240 + 5 个 `cv_screen` 64×192 + 2 个 `full_data` 全量模型），同时提供 PyTorch `.pt` 与 ONNX `.onnx`（opset 17，输出 `(N,4,10)` softmax），`onnx/` 目录可直接用于 FeishuAgent 本地推理。
+- **clickWord 模型**：487 类 ResNet18@64×64 分类器 + CenterNet 字形检测器 + 3 张固定底图 + 487×90° 字体模板矩阵（`assets/template_matrix.npy`），PyTorch + ONNX 双格式，包含完整的 `assets/vocab.json`、`bg6/bg8/bg9.png`。
+- 详细模型文件说明、输入输出、推理示例与模型卡链接见 [docs/MODELS.md](docs/MODELS.md)。
+
 ---
 
 ## 1. 项目概览
@@ -46,6 +57,7 @@ zhiwang-captcha-ocr-funetune/
 ├── docs/
 │   ├── CAPTCHA_TYPES.md         # ★ 四类验证码的来源接口、数据格式与求解实现
 │   ├── DATASETS.md              # ★ HF / ModelScope 数据集链接、统计、字段与读取示例
+│   ├── MODELS.md                # ★ HF / ModelScope 模型链接、文件说明与集成用法
 │   ├── EXPERIMENTS.md           # 实验报告、指标、日志与数据资产索引
 │   ├── REPRODUCE.md             # 环境准备、采集、标注、训练、导出、集成与测试命令
 │   └── SECURITY.md              # 隐私与安全说明
