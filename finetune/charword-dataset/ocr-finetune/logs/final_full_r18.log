@@ -1,0 +1,22 @@
+train=5071 val=0 test=761 device=mps
+{"epoch": 0, "loss": 2.1413053440142282, "sec": 52.1}
+{"epoch": 1, "loss": 1.0645659679098973, "sec": 44.2}
+{"epoch": 2, "loss": 0.619661708421345, "sec": 43.6}
+{"epoch": 3, "loss": 0.5579942653450785, "sec": 43.8}
+{"epoch": 4, "loss": 0.5398269914373567, "sec": 43.1}
+{"epoch": 5, "loss": 0.5315151252324068, "sec": 44.0}
+{"epoch": 6, "loss": 0.526667240299756, "sec": 44.0}
+{"epoch": 7, "loss": 0.5231034604808952, "sec": 44.5}
+{"epoch": 8, "loss": 0.5200159247917465, "sec": 43.3}
+{"epoch": 9, "loss": 0.518817546246927, "sec": 44.6}
+{"epoch": 10, "loss": 0.5173518054092987, "sec": 44.3}
+{"epoch": 11, "loss": 0.516074213800551, "sec": 44.5}
+{"epoch": 12, "loss": 0.5151154700713821, "sec": 42.3}
+{"epoch": 13, "loss": 0.5142822092092489, "sec": 43.4}
+{"epoch": 14, "loss": 0.5140413928635513, "sec": 43.0}
+{"epoch": 15, "loss": 0.513701769370067, "sec": 43.3}
+{"epoch": 16, "loss": 0.5130768214599996, "sec": 42.5}
+{"epoch": 17, "loss": 0.5128028234349021, "sec": 44.4}
+{"epoch": 18, "loss": 0.5127033138576942, "sec": 42.2}
+{"epoch": 19, "loss": 0.5127732738663878, "sec": 43.1}
+SUMMARY {"best_val_acc": -1.0, "test_acc": 1.0, "test_char": 1.0, "note": "test set was used for training; test_acc is not a held-out estimate"}

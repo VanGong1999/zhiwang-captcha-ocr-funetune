@@ -1,0 +1,33 @@
+{
+ "cfg": {
+  "name": "cls2_r18_64",
+  "arch": "resnet18.a1_in1k",
+  "epochs": 12,
+  "bs": 256,
+  "lr": 0.0005,
+  "head_lr_mult": 5.0,
+  "wd": 0.05,
+  "smoothing": 0.1,
+  "drop": 0.2,
+  "ema": 0.998,
+  "seed": 1,
+  "workers": 8,
+  "synth_dir": "finetune/clickword-dataset/finetune/synth_crops",
+  "synth_max": 60000,
+  "synth_repeat": 1,
+  "real_weight": 1,
+  "decoy_min": 0.9,
+  "no_synth": false,
+  "no_decoy": false,
+  "num_classes": 487
+ },
+ "log": [
+  {
+   "epoch": 0,
+   "loss": 5.9844,
+   "sec": 217.4,
+   "val_acc": 0.0856,
+   "val_3of3": 0.0
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CNKI 点选文字验证码标注</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">CNKI 点选文字标注</div>
+  <div class="stats" id="stats">加载中…</div>
+  <div class="nav">
+    <button id="btnPrev" title="上一张">← 上一张</button>
+    <input id="jumpInput" type="number" min="1" placeholder="#">
+    <button id="btnJump">跳转</button>
+    <button id="btnNext" title="下一张">下一张 →</button>
+    <button id="btnNextUnlabeled">跳到未标注</button>
+    <label class="check"><input type="checkbox" id="onlyUnlabeled"> 只看未标注</label>
+    <button id="btnRefresh">刷新列表</button>
+    <a class="switch-link" href="/charword">字符验证码 charWord →</a>
+  </div>
+</header>
+<main class="layout">
+  <section class="stage-wrap">
+    <div class="canvas-box">
+      <canvas id="canvas" width="930" height="465"></canvas>
+      <div class="loading" id="loading" hidden>加载中…</div>
+    </div>
+    <div class="hint" id="hint">
+      在图片上点击目标字中心 → 自动生成小框（或按住拖动直接画框）；拖动框移动，拖四角缩放，滚轮缩放选中的框（缩放后会记住新尺寸）。
+      快捷键：<b>1/2/3</b> 选目标字，<b>Delete</b> 删除框，<b>方向键</b> 微调（Shift ×5），<b>Enter</b> 保存并下一张，<b>A</b> 自动标注，<b>S</b> 跳过。
+    </div>
+  </section>
+  <aside class="side">
+    <div class="panel">
+      <h2>目标字（按点选顺序）</h2>
+      <div id="words" class="words"></div>
+    </div>
+    <div class="panel">
+      <h2>操作</h2>
+      <div class="actions">
+        <button id="btnAuto" class="primary">Codex 自动标注 (A)</button>
+        <button id="btnSave" class="primary">保存并下一张 (Enter)</button>
+        <button id="btnSkip">跳过 (S)</button>
+        <button id="btnClear">清除本张</button>
+      </div>
+      <div class="status" id="status"></div>
+      <div class="model" id="modelInfo"></div>
+    </div>
+    <div class="panel">
+      <h2>当前样本</h2>
+      <div class="sample-meta" id="sampleMeta"></div>
+    </div>
+  </aside>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>

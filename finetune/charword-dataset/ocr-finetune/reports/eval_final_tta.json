@@ -1,0 +1,40 @@
+{
+ "runs": [
+  {
+   "run": "final_r18_80x240",
+   "fold": 0,
+   "test_acc_if_single": 1.0
+  },
+  {
+   "run": "final_r18_80x240",
+   "fold": 1,
+   "test_acc_if_single": 1.0
+  },
+  {
+   "run": "final_r18_80x240",
+   "fold": 2,
+   "test_acc_if_single": 1.0
+  },
+  {
+   "run": "final_r18_80x240",
+   "fold": 3,
+   "test_acc_if_single": 1.0
+  },
+  {
+   "run": "final_r18_80x240",
+   "fold": 4,
+   "test_acc_if_single": 1.0
+  }
+ ],
+ "tta": true,
+ "test": {
+  "n": 761,
+  "seq_acc": 1.0,
+  "errors": []
+ },
+ "oof": {
+  "n": 4310,
+  "seq_acc": 1.0,
+  "errors": []
+ }
+}

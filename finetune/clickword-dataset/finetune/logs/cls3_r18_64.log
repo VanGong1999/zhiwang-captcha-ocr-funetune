@@ -1,0 +1,12 @@
+real train=18772 (x1) val=1764 test=1764 synth_pool=60000 synth/epoch=24000 classes=487 device=mps
+{"epoch": 0, "loss": 6.0185, "sec": 66.4, "val_acc": 0.05499, "val_3of3": 0.0}
+{"epoch": 1, "loss": 3.4427, "sec": 65.5, "val_acc": 0.76871, "val_3of3": 0.44728}
+{"epoch": 2, "loss": 1.8306, "sec": 65.8, "val_acc": 0.92517, "val_3of3": 0.78231}
+{"epoch": 3, "loss": 1.5067, "sec": 64.8, "val_acc": 0.95692, "val_3of3": 0.87245}
+{"epoch": 4, "loss": 1.3726, "sec": 67.3, "val_acc": 0.97336, "val_3of3": 0.92347}
+{"epoch": 5, "loss": 1.3054, "sec": 64.0, "val_acc": 0.97676, "val_3of3": 0.93537}
+{"epoch": 6, "loss": 1.2584, "sec": 58.6, "val_acc": 0.98073, "val_3of3": 0.94558}
+{"epoch": 7, "loss": 1.2284, "sec": 57.8, "val_acc": 0.98469, "val_3of3": 0.95578}
+{"epoch": 8, "loss": 1.2119, "sec": 58.5, "val_acc": 0.98526, "val_3of3": 0.95748}
+{"epoch": 9, "loss": 1.2013, "sec": 57.0, "val_acc": 0.98526, "val_3of3": 0.95748}
+SUMMARY {"best_val_acc": 0.9852607709750567, "test_acc": 0.9829931972789115, "test_3of3": 0.9489795918367347}

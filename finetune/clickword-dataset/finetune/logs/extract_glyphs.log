@@ -1,0 +1,6 @@
+1000 25.8 s
+2000 46.0 s
+3000 73.2 s
+4000 97.9 s
+5000 121.5 s
+done 5884 clean4 5649 flags {'ann_empty': 14, 'decoy_clusters=4': 1, 'decoy_clusters=2': 186, 'decoy_clusters=3': 20, 'decoy_clusters=0': 12, 'decoy_clusters=5': 1, 'decoy_clusters=10': 1} sec 142.7

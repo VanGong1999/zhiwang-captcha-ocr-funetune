@@ -1,0 +1,37 @@
+{
+ "cfg": {
+  "name": "smoke",
+  "arch": "resnet34.a1_in1k",
+  "fold": 0,
+  "epochs": 1,
+  "bs": 64,
+  "lr": 0.0005,
+  "head_lr_mult": 5.0,
+  "wd": 0.05,
+  "smoothing": 0.1,
+  "drop": 0.2,
+  "ema": 0.998,
+  "h": 80,
+  "w": 240,
+  "seed": 0,
+  "workers": 6,
+  "exclude": null,
+  "relabel": null,
+  "with_test": false
+ },
+ "summary": {
+  "best_val_acc": 0.01508120633661747,
+  "test_acc": 0.022339027374982834,
+  "test_char": 0.3978317975997925
+ },
+ "log": [
+  {
+   "epoch": 0,
+   "loss": 2.236242989324174,
+   "sec": 51.2,
+   "val_acc": 0.01508120633661747,
+   "val_char": 0.4022621810436249,
+   "val_nll": 1.970499038696289
+  }
+ ]
+}

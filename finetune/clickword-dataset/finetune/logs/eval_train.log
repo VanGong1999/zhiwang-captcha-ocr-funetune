@@ -1,0 +1,1 @@
+{"split": "train", "n": 4708, "time_sec": 140.8, "word_click_in_gt_box": 1.0, "sample_3of3": 1.0, "n_boxes4": 1.0, "mean_dist_px": 0.0, "median_dist_px": 0.0, "p95_dist_px": 0.0, "mean_conf": 0.9993, "min_conf": 0.8406, "mean_margin": 8.589, "n_fail": 0}

@@ -1,0 +1,6 @@
+# 仅验证码相关的精简依赖（完整 FeishuAgent 依赖在其自身仓库）
+playwright==1.66.0
+python-dotenv==1.2.4
+numpy==2.5.5
+pillow==13.0.0
+onnxruntime==1.32.0

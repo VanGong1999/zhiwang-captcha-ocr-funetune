@@ -1,0 +1,15 @@
+{
+  "name": "cnki-captcha-collector",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "collect": "node collect.mjs",
+    "annotate": "node annotator/server.mjs",
+    "export-yolo": "node annotator/export-yolo.mjs"
+  },
+  "dependencies": {
+    "playwright": "1.65.2"
+  }
+}

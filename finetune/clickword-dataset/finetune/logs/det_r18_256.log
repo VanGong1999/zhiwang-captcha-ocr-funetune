@@ -1,0 +1,3 @@
+train real=4708 synth=10000 val=588 test=588 device=mps
+{"epoch": 0, "loss": 0.9547, "hm": 0.6439, "wh": 0.0848, "off": 0.226, "sec": 241.1, "recall_iou50": 0.99915, "recall_center_in_box": 0.99957, "sample_all4_iou50": 0.9966, "avg_iou": 0.8863, "mean_center_err_px": 0.92, "avg_det": 4.0}
+{"epoch": 1, "loss": 0.3366, "hm": 0.1927, "wh": 0.0332, "off": 0.1107, "sec": 224.4, "recall_iou50": 1.0, "recall_center_in_box": 1.0, "sample_all4_iou50": 1.0, "avg_iou": 0.9117, "mean_center_err_px": 0.68, "avg_det": 4.0}

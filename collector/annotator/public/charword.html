@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CNKI 字符验证码标注（charWord）</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">CNKI 字符验证码标注 <small>charWord</small></div>
+  <div class="stats" id="stats">加载中…</div>
+  <div class="nav">
+    <button id="btnPrev" title="上一张">← 上一张</button>
+    <input id="jumpInput" type="number" min="1" placeholder="#">
+    <button id="btnJump">跳转</button>
+    <button id="btnNext" title="下一张">下一张 →</button>
+    <button id="btnNextUnlabeled">跳到未标注</button>
+    <label class="check"><input type="checkbox" id="onlyUnlabeled"> 只看未标注</label>
+    <button id="btnRefresh">刷新列表</button>
+    <a class="switch-link" href="/">← clickWord 标注</a>
+  </div>
+</header>
+<main class="layout">
+  <section class="stage-wrap">
+    <div class="canvas-box">
+      <img id="pic" class="char-img" alt="charWord 验证码">
+      <div class="loading" id="loading" hidden>加载中…</div>
+    </div>
+    <div class="hint">
+      打开未标注样本会自动调用 Codex 识别图中的字符（约 8–15 秒），识别结果只作为「待审核」填入输入框，<b>不会自动保存</b>。
+      请核对/修改输入框后按 <b>Enter</b> 保存并下一张；<b>A</b> 重新自动识别，<b>S</b> 跳过。
+    </div>
+  </section>
+  <aside class="side">
+    <div class="panel">
+      <h2>识别结果（待审核）</h2>
+      <input id="textInput" class="char-input" type="text" maxlength="12" placeholder="请输入验证码" autocomplete="off" spellcheck="false">
+      <div class="char-count" id="charCount">0 / 12</div>
+    </div>
+    <div class="panel">
+      <h2>操作</h2>
+      <div class="actions">
+        <button id="btnAuto" class="primary">Codex 重新识别 (A)</button>
+        <button id="btnSave" class="primary">保存并下一张 (Enter)</button>
+        <button id="btnSkip">跳过 (S)</button>
+      </div>
+      <div class="status" id="status"></div>
+      <div class="model" id="modelInfo"></div>
+    </div>
+    <div class="panel">
+      <h2>当前样本</h2>
+      <div class="sample-meta" id="sampleMeta"></div>
+    </div>
+  </aside>
+</main>
+<script src="/charword.js"></script>
+</body>
+</html>

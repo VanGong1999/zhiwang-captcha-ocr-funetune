@@ -1,0 +1,26 @@
+[
+  {
+    "id": "charword/2026-12-20/031457_36ac5777",
+    "old": "3993",
+    "new": "3893",
+    "evidence": "pos1 label=9 but glyph has two stacked loops (8); independent fold model r18@80x240 (epoch 6) and screening CV model both predict 3893 with p=0.93/0.87; blue-pixel mask comparison against same-position 8/9 references."
+  },
+  {
+    "id": "charword/2026-12-20/111926_518a81d9",
+    "old": "6677",
+    "new": "6617",
+    "evidence": "pos2 label=7 but glyph is a narrow vertical stroke with small top-left flag (1), not a wide-top-bar 7; model p=0.885 (1 vs 7=0.025)."
+  },
+  {
+    "id": "charword/2026-12-20/013125_7c8f5912",
+    "old": "0572",
+    "new": "0512",
+    "evidence": "pos2 label=7 but glyph is 1 (narrow stem, no wide top bar); model p=0.947 (7=0.015)."
+  },
+  {
+    "id": "charword/2026-12-20/035731_40a8bc98",
+    "old": "1759",
+    "new": "7759",
+    "evidence": "pos0 label=1 but glyph has a full-width top bar and diagonal stem (7); model p=0.796 (1=missing from top3; pos1 same image is 7)."
+  }
+]

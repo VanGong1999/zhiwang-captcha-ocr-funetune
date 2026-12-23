@@ -1,0 +1,29 @@
+  final_r18_80x240/fold0: test_acc=100.0000%
+  final_r18_80x240/fold1: test_acc=100.0000%
+  final_r18_80x240/fold2: test_acc=100.0000%
+  final_r18_80x240/fold3: test_acc=100.0000%
+  final_r18_80x240/fold4: test_acc=100.0000%
+TEST (ensemble): n=761 seq_acc=100.000000% char_acc=100.000000% errors=0
+OOF (ensemble): n=4310 seq_acc=100.000000% char_acc=100.000000% errors=0
+wrote reports/eval_final_tta.json
+  screen_r18_64x192/fold0: test_acc=100.0000%
+  screen_r18_64x192/fold1: test_acc=100.0000%
+  screen_r18_64x192/fold2: test_acc=100.0000%
+  screen_r18_64x192/fold3: test_acc=100.0000%
+  screen_r18_64x192/fold4: test_acc=100.0000%
+TEST (ensemble): n=761 seq_acc=100.000000% char_acc=100.000000% errors=0
+OOF (ensemble): n=4310 seq_acc=100.000000% char_acc=100.000000% errors=0
+wrote reports/eval_screen_tta.json
+  final_r18_80x240/fold0: test_acc=100.0000%
+  final_r18_80x240/fold1: test_acc=100.0000%
+  final_r18_80x240/fold2: test_acc=100.0000%
+  final_r18_80x240/fold3: test_acc=100.0000%
+  final_r18_80x240/fold4: test_acc=100.0000%
+  screen_r18_64x192/fold0: test_acc=100.0000%
+  screen_r18_64x192/fold1: test_acc=100.0000%
+  screen_r18_64x192/fold2: test_acc=100.0000%
+  screen_r18_64x192/fold3: test_acc=100.0000%
+  screen_r18_64x192/fold4: test_acc=100.0000%
+TEST (ensemble): n=761 seq_acc=100.000000% char_acc=100.000000% errors=0
+OOF (ensemble): n=4310 seq_acc=100.000000% char_acc=100.000000% errors=0
+wrote reports/eval_combined_tta.json

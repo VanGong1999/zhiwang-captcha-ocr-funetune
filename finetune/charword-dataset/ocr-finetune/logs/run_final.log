@@ -1,0 +1,19 @@
+ALL_FINAL_DONE
+== logs/final_f0.log
+SUMMARY {"best_val_acc": 1.0, "test_acc": 0.9986859560012817, "test_char": 0.999671459197998}
+== logs/final_f1.log
+SUMMARY {"best_val_acc": 1.0, "test_acc": 1.0, "test_char": 1.0}
+== logs/final_f2.log
+SUMMARY {"best_val_acc": 1.0, "test_acc": 1.0, "test_char": 1.0}
+== logs/final_f3.log
+SUMMARY {"best_val_acc": 1.0, "test_acc": 1.0, "test_char": 1.0}
+== logs/final_f4.log
+SUMMARY {"best_val_acc": 1.0, "test_acc": 1.0, "test_char": 1.0}
+== logs/final_full_r18.log
+SUMMARY {"best_val_acc": -1.0, "test_acc": 1.0, "test_char": 1.0, "note": "test set was used for training; test_acc is not a held-out estimate"}
+== logs/final_full_r34.log
+SUMMARY {"best_val_acc": -1.0, "test_acc": 1.0, "test_char": 1.0, "note": "test set was used for training; test_acc is not a held-out estimate"}
+== logs/final_full_r18.log
+SUMMARY {"best_val_acc": -1.0, "test_acc": 1.0, "test_char": 1.0, "note": "test set was used for training; test_acc is not a held-out estimate"}
+== logs/final_full_r34.log
+SUMMARY {"best_val_acc": -1.0, "test_acc": 1.0, "test_char": 1.0, "note": "test set was used for training; test_acc is not a held-out estimate"}

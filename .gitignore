@@ -1,0 +1,34 @@
+# ---------- 本地隐私 / 凭据：绝对不要提交 ----------
+.env
+.env.*
+!.env.example
+**/runtime.env
+**/runtime.env.*
+!**/runtime.env.example
+cnki-cookies.json
+**/cnki-cookies*.json
+**/storage-state*.json
+**/*cookie*jar*.json
+**/cookies*.sqlite*
+*.pem
+*.key
+
+# ---------- 依赖 / 缓存 ----------
+node_modules/
+.venv/
+.venv-*/
+**/__pycache__/
+*.pyc
+.DS_Store
+
+# ---------- 大文件 / 模型权重 / 原始图片数据（请从 Hugging Face / ModelScope 下载） ----------
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.npy
+*.pkl
+*.parquet
+**/data/
+collector/logs/
+collector/collector.pid

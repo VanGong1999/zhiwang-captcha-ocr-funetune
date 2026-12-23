@@ -1,0 +1,40 @@
+{
+ "cfg": {
+  "name": "probe_r18_64",
+  "arch": "resnet18.a1_in1k",
+  "epochs": 2,
+  "bs": 128,
+  "lr": 0.0005,
+  "head_lr_mult": 5.0,
+  "wd": 0.05,
+  "smoothing": 0.1,
+  "drop": 0.2,
+  "ema": 0.998,
+  "size": 64,
+  "margin": 0.15,
+  "seed": 0,
+  "workers": 4,
+  "subset": 0,
+  "num_classes": 487
+ },
+ "log": [
+  {
+   "epoch": 0,
+   "loss": 5.9589,
+   "sec": 28.4,
+   "val_acc": 0.06633,
+   "val_loss": 5.3081
+  },
+  {
+   "epoch": 1,
+   "loss": 4.7915,
+   "sec": 17.8,
+   "val_acc": 0.18594,
+   "val_loss": 4.2676
+  }
+ ],
+ "summary": {
+  "best_val_acc": 0.18594104308390022,
+  "test_char_acc": 0.17517006802721088
+ }
+}
